@@ -1,0 +1,1342 @@
+ELF          (            h    4     ( / .          GNU ≈kÌΩh!®w}µB!ÿ2ùà         Linux        H-È∞ç‚–M‚ 0 „ 0@„ 0ìÂ†·   „  @„˛ˇˇÎ 0 „ 0@„ 0ìÂ
+ S„0†É 0†ìs0ÔÊ  S„   
+ÚÁ 0 „ 0@„ 0ìÂ  S„	  
+ 0 „ 0@„ 0ìÂ S„
+  ö 0 „ 0@„ 0ìÂ
+ S„  ä 0 „ 0@„ 0ìÂ†·   „  @„˛ˇˇÎ 0†„0
+Â	  Í˛ˇˇÎ 
+Â0Â  S„  
+0Â	  Í0Â0É‚0
+Â 0 „ 0@„ 0ìÂ Â R·Ôˇˇ: 0†„ †·–K‚ àΩË H-È∞ç‚   „  @„˛ˇˇÎ  „ àΩËcount               §ˇ     parmtype=count:uint parm=count:Number of Hello calls (1-10 recommended) license=Dual BSD/GPL author=artem  vermagic=4.19.325 SMP mod_unload ARMv7 p2v8  name=hello2    depends=hello1  6hello2 starting with count=%u
+    4count=%u is not recommended, but continuing
+  6hello2 unloaded
+ /home/artem/lab6/hello2.c   @õÅ∞∞ÄÑ            @õÅ∞∞ÄÑ               L                                                      hello2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 GCC: (GNU Toolchain for the A-profile Architecture 8.3-2019.03 (arm-rel-8.36)) 8.3.0  GCC: (GNU Toolchain for the A-profile Architecture 8.3-2019.03 (arm-rel-8.36)) 8.3.0 A0   aeabi &   7-A 
+ A	
+"    ˇˇˇˇ |
+ (                ãé   
+¯   
+                   ãé   
+ 2       g    „                 %   %   %   F   F     Ô#   _   M   á  X   ú  p   0  ¬  É   ≈  Ç$  #  ù      ç
+  ∞   	int ∞   É  F   Y!  æ  *€    a  
+s8 d   
+u8 w   
+u16 ë   ¯   
+s32 §   	  
+u32 º   
+u64 œ   %   B  F        1F   Ø  2F   Ã  DF   ‹  E∞     X»    X   Ö  “  ù   É  ®  ù   ñ   I  `   !U  É!  .y  Œ
+  7a  »  <m  ô  ûF   
+∞	  q  ±∞     ç  ≤˜  
+  ∫B  U  ªB   ﬁ$  ªB      \	  ‡q  U  ·q     ‚	Ç    H  Ç  q    w  
+  @@JÄ  `  KH/   ¿
+  N  °  Q ﬂ-  a$  TÔ-  H•  UΩ.  |¶#  VM   Ä„  WM   Ñó  X5%  à]  [E0  åå  \
+K0  ê   ]F   î#  aÌ  òkp cQ0  ¨Ì  dF   ∞v!  gF   ¥ˆ
+  hE0  ∏z  i
+K0  º‰  j ú  ¿"	  } ú  ¡Œ  ÄE0  ƒﬂ!  Å
+K0  »i
+  ÇF   Ã  ÖF   –Ö  Ü \0  ‘
+  â¸  ÿ~   å°/  @ 
+  ç°/  0Ω  êè-  `‘  í%   î 
+  ñ
+F   ò…  ó  ú”  òb0  §Ò   ùh0  ®‰   û0  ¨ë  °s0  ∏Ù$  §~0  ºÊ  ©Ö  ¿ú"  ≠à  ƒ!  ÆF   »#  ≤F   Ã∑  ≥Ñ0  –Ë  ∫F   ‘M  ªä0  ÿ?  æï0  ‹’
+  øF   ‡÷  ¿¶0  ‰m"  ¡F   Ëb   “  ÏÅ	  ‘  Ù7
+  ◊	∆  ¸G  Ÿ
+    Á   ä  
+ì   G¥  É   H%    °   IM    å  ˛  8∆   π    	F   Ç  	 F   h   
+     
+t¸     ∞   g  
+        ¢
+  
+á  ú  
+á1  Ê  
+à  ‹  
+à6  X   Y   y
+  
+èN  O  
+êÖ  G  
+ëF   ü  
+ö
+ú  s  
+†∆  ç
+  
+¢
+ú  _   ¨   °  o  
+¨  h  ¨  ∞   ‘   æ  ?…  c  S
+N  u  ¿∞   ¿  ¡∞   Â"  ∞   }
+     ÿ  ‹%   
+≈
+  
+<P   a  
+=
+Ù
+   b  
+>S   ‹  E$(   B  l   ∞    î  Fy    ]     ∞   )
+  ∞   g$  ∞   ÿ   ∞   &   ∞     ∞   D  ∞   f   ∞   π"  
+ú  Z  "  ﬂ#  6∞   ˙  8
+ú  Œ   F   >
+Y  È   H$  |  ›  É  ˇ
+       #  F   Õ  ]ü   %  ^ X    â  _ X   
+  ` ú   f  ü  ¥  F    §  #  c ¥  -  e¨  ç  p¨  
+˝  "	  µ  %    Z
+  M   C
+  #ù   U%  %ù   
+ 
+ª   J	  [%  ∞    3  ∞    
+t  qr	  8  r	ç	   ¬  s	∏	   Ç	  Ç	  %     à	  C   r	  ≠	  Ç	  Ç	  %   ≠	    ≥	  d   ì	  j	  xJ	  m  µ%   Æ  ∂&  „$  ∏Ó	   Ù	  !U  ∏'Ó	  ‚  .»   £"   
+  "–  CQ%   
+  
+M
+  Ω
+  ¯    U  ¯    #o
+  $/  
+   $Õ  %
+   
+
+	
+  %M
+    ¥   o
+  Æ  ∞   ƒ  ∞   
+u$  æ
+  ’  
+    Z  £
+  #>‡
+  $  ?£
+   
+A   =Ù
+  % 
+    p  I‡
+  ï  
+"	  ﬂ  #∞   h  $∞   A"  R∞     S∞     M
+  <
+  
+	d
+  &val Ø    Ú  M
+  
+	á
+  &val ª    C  p
+  
+˙  "ª
+  a  #Ù
+   b  $   O  & ì
+  
+b	ﬁ
+  ”  bﬁ
+    %   Ó
+  F     J%  b8«
+     cÓ
+  \   F   ÜD  Õ   &  ä!  x  }  ;"  ì
+   Ó
+  T  F    \  ôD  'ß
+   F   '§     n   
+
+  k  ¸  ç	  ?  
+   ã  ¥  F    §  D  D¥  ú  W∞   
+¸#  4`˘  ;  a˘   q
+  b%   0   	
+  F       @n#
+  &x o #
+    X   2
+  (F    'z   F   Ñô
+  Œ   Ù  J     C!  6%  y
+  <  O   À  @  	+   
+e#  
+π
+   'Î   F   ô`  Ÿ"   l   
+!  ´  F     à"  {  y   F#  ‹  	)  
+ë  
+7#  ∆  
+¯  ÿ  B  2  º  &!  6   Â  &%  >
+  2  √
+  H	  E  ö!   '	   F   »ó  Ú   ∞  y  v   ƒ  ¶   
+≥  ﬂø  ≤  Ë6    ≥  È6    
+H  @Ï  ‚  Ì   =  Óó  (   ‰  8P"  Ú%   <     F    â   F    =     P  ñ  î#    ]  $Ñ  |  ∞    ˇ	  ∞   ﬁ  ∞   ‚  Ñ     î  F     C  4Õ  pcp =   	
+  "‚   $x  #Õ  % ‚   ›  F   
+  ˛  '  	
+  (‚    è  )   ‚     F    !   F   .J  :!   ¶  4   ‡       Ä@g    k   %  m%   º  x   R  }ª   µ  ~#¡  $™$  Ö«  (≤  â%   ,¿  ¥%   0,$  µ%   4ú  ∂%   8°  ∏M   <5   ¿%   @Û  »∞   D)c
+  À	
+  @Ä¸#  ŒÕ  ÄU%  —%   a  ‘Ù
+  Ùœ
+  ◊	
+  @ ò  ﬁ%    
+  ‚%   à  ‰6   ,  ÌF   /  ÓF   ã  Ô∞   ∑!  Ù	ú  w#  ˜	ú  H
+  ˘	
+  @@t  ˚›  @˛  ¸Ì  p %     F    B  "  F      ¿@pª  )≈  qÉ  @ J   rî   S  s∞   (¬  uÇ	  ,\  å%   0°  ç%   4¢  é%   8≤   ê∞   <ÿ  ëª
+  @£  íª
+  L‹  ì
+  XN  ï∞   \%  ñ  `Û"  ò∞   dH  õ∞   h>  ú  l#"  ùª
+  p£   û
+  |  §%   Äc
+  Ø	
+  @¿)  ∞Ù
+  ¿H  √ø  ƒU%  ≈%   œ
+  «	
+  @@Ü   $§  @t  À™  D  "   î   %   —  ›  F   
+ ‰  Ì  F   
+ ‰  ¸  (F    * F   ;  º   ™    ë  KC    LC   ù#  M∞     J   õ  (^f  	  _f      v  F    Ç  dÇ	  +J  @î  F    I  §  F      ›  ‰  ∫  F    
+Ô!  ’  A  
+    ”#  
+∞   e  ∞   
+^
+  5/  Ω
+  6‰   ¥  7Ù
+  &osq 9∫  È  ;   
+Ú  ~  |  ‰   È     ¥  !æ
+  &osq #∫  Ω
+  (
+   
+K   ô  ”   ﬁ
+    ﬁ   ;~  }"   &F   œ   Y~  ◊   Z~  ¥   [~  …   \~  ,   Ò  F     ·  ß   Ò  ,     F    F       ô	   W  +
+  !g∞   ≥  "ì%   Ù  "î%   ,ô$  #P'&  @,r  #QL1   @=  #æ%   ˜  $
+∞   ¨  $∞   ì  %«F   ·    ö  b  &Ç!ü  .  &É!ü  œ  &Ñ!ü  "  &Ö!ü  é  &Ü!ü  â  &á!ü  ∫$  &à!ü  
+⁄  '(  ®  'F    ≠   'ª
+   ˇ   
+34   :  ∞   S  S  %   à    Y  
+e  
+6é  ã  
+7(   U  
+8S  l  
+9∞    
+≠  
+A∂      
+B/   b  
+CS   #  
+Ó&é  ^  T∞   ∞   ﬂ  F    Ó  Äœ  e  å
+N  ∏  ë"       à   Ò  (F   #)>E  $Ú   )?J  $Ú   )@ &   Ú    E  
+
+  )=~  %#   Ù  )B%   N
+  )Cà   
+  )EP  õ   )F∑   T  (|F   â  (Ä∞   %   æ  F      *Æ  T
+  +Gà  ¯   +H‚   ,    F   'd   F   +]  '
+     
+  ñ   S   )  F        +d)  	  +fÓ  
+Ω	  ,	ï  €  ,
+∞    Ô  ,
+∞   ∏  ,∞    %  ,
+ô  ¨
+  ,ô   F  •  F    Ü  ,ï  J  -%      -%   ˛  .RÎ  ç  /$  *  /%%    \  /&     /'    ÷  
+Y   /+-  ç  /,     ∞    ”  5  0(
+E  ∞   h  h  ∞   à  3  Ò    n  
+4
+  $0qÒ  U
+  0sM    *  0tà  a   0u∞   ﬂ   0v
+ê  §$  0wh  5  0x  î  0y%  ƒ   0zà  À   0{à     «  
+/  0_  %   0`
+   ≠   0aª
+    9   ˜       d
+   á
+  n  H   Ï  0Õ=  Z
+   T  Ü   18=   
+  2!
+N  Û
+  3^
+N  É  4	º      4
+ë   “  4
+º   ∏  4§   I  4
+º   #4å·  $£   4çß  $  4éÉ   
+Œ  4ä	  [  4ãß   ﬁ  4èø   =  4ê·  
+:  4∑q  ™  4∏≥   i  4πÉ  ∫  4∫≥  ‚
+  4ªÉ   ä  4ºÉ   
+√  4Ωè   =  4æ   ©   (4/  T  40≥   ô  41≥  „  42≥    43É  Ø"  44
+õ  $#  45≥  £  46≥  …	  47≥  ∂  48≥   ,#  49≥  $ 	  #   ∑
+  5  -6cS  $∫   6d  .\	  6eH   /«  ,6\”  O
+  6]É      6^É   |  6_É   ä  6`É   x  6a”  	  6b  0/  k  6g  1F  6h$    S  
+ê
+  6p  5  6qÙ
+   ƒ  6r
+Î  d  6s ”    Ÿ  à  $  F   ? %   :  F   F    2idr 7o  S  7Ÿ   ã  7F   ƒ   7F    
+ú
+  Ä7‡ä  <
+  7·2    ú
+  7‰ñ   o  
+œ!  8R—  ¬  8S%    ˇ  8U  	  8[F   
+É  <8∂F  &kn 8∏    U%  8πF   
+  8º:  
+  8Ω  Ì  8æ   ’   8ø°"  $|  8¬  («  8ƒª
+  0  —  
+Ç  8^g  J  8_     ˛  X8Å   |  8Ç   Z$  8É  x  8ç   °  8éM   3rb 8ê÷  &ns 8íÓ	  p  8ìF    %V!  (#  8ö
+à  @&id 8ú8!  HU%  8ùù   Pﬂ   8ûê  Rô  8üâ!  T  g  
+2  8b^   &ops 8c!   ã
+  8d!  d
+  8e
+«  ä  8f    
+   ,8€˛   ã
+  8‡à#   )  8·	ô#  ﬁ  8Ó≥#  Ë  8
+Õ#  2"  8Ò
+Ï#  E  8Ú	$  ˘  8Ù&$  ¶  8˛	”  T  8 ú   5  8&$  $  8	@$  ( ^    ˛   F   	!  
+8k8!  &ino 8r   Ü  8s   4  8j V!  5!  6id 8u&   #8îÑ!  6dir 8ïú  $  8ñL  $Ö  8ó    ≈   Ñ!  
+˙   8©Î!  °  8™"     8´)"  Ñ   8≠H"  j%  8Ø]"  ’  8∞|"  9  8≤õ"   ∞   "  F  -  Ö    Î!  ∞   "  "  F    $"  ˇ   
+"  ∞   H"     M   ê    /"  ∞   ]"       N"  ∞   |"        M     c"  ∞   õ"  "     F    Ç"   è!  
+V  T8«c#  &kn 8…    Z
+  8 Y  ˇ  8À"  #  8Ã
+à  ^
+  8œÌ  ·	  8–Ì  $%   8—∞   8¿
+  8“  <)  8”
+Ö  D¶  8’
+”  H7A  8÷	ú   L7/  8◊	ú  L«   8ÿ%m#  P $  c#   h#  ∞   Ç#  Ç#    ß"   s#  ô#  Ç#    é#  ∞   ≥#  "  à    ü#  à  Õ#  "  Ò    π#  à  Ï#  "  à  Ò    ”#  $  "  à    Ú#  ﬂ  &$  Ç#  Ö  ”  «    $  ∞   @$  Ç#  ≠	    ,$  '°   F   9k$  V     s	   
+s  9'«$     9(F$   #  9)	—$  ˛  9*
+‹$    9+¸$  ë  9, %  ≥   9-	   k$  ú   Ã$  à   ◊$  Ó	  Ò$  Ò$    ˜$  <   ‚$  Ó	   %  
+≥
+  :5%  °  :M    ﬂ   : ê    ;%  
+⁄
+  $;AÛ%  °  ;BM    .  ;C  x  ;D5%  4  ;E
+'  “   ;Fm'  &sd ;G     ;Hñ&  7€  ;LF    7>  ;MF    7Æ#  ;NF    7I   ;OF    7Ü  ;PF      
+%   Û%  
+   :÷'&  (  :◊E&   4!  :ÿi&   ˇ%  ﬂ  E&  5%  Û%  Ö    ,&  ﬂ  i&  5%  Û%  M   ”    K&  
+Ê
+  <ä&  
+  <
+    ≠  <o&  
+  =±&  z  =
+ä&    Â
+  ;%
+N  –  ;)&  
+4  4;¿
+'  ¿
+  ;¡   ˇ  ;¬
+Ù
+  8  ;√;%  j  ;ƒ )  0  …&  
+   ;ãm'  )  ;å	~'      ;çÑ'  1  ;é˘%  W#  ;è*ü'  ˜  ;ê¥'  :$  ;ë	œ'    '  ~'  5%    s'   '&  ô'  ô'  5%    «$   ä'  Ó	  ¥'  5%    •'  œ'  5%  1  7    ∫'  8[  î;î&(  Î  ;ï&(   ^  ;ñ6(  º  ;ó∞   å&buf ;ò F(  ê1j
+  ;ô∞   ê Ö  6(  F    Ö  F(  F    X   W(  9F   ˇ  
+—	  ;úå(    ;ù´(   °  ;û (  ˜  ;üÙ(   W(  ∞   •(  
+'  5%    ë(  •(  M   ƒ(  
+'  5%    ∞(  ƒ(  ∞   Ë(  
+'  5%  Ë(    ’'   œ(  Ó(  ñ  ;´'&   å(  "  ;Â5%  ˇ
+  ;Á5%  6  ;È5%  n
+  ;Î5%  W  ;Ì5%  
+§  >1â)  U%  >3F    &set >5*  &get >7)*  Å  >9	   G)  ∞   ¢)  M   ¢)    
+*  
+Ø  >G
+*  °  >HM    &mod >IÍ*  &ops >J!*  ‘"  >K  }  >L‚   U%  >MÌ   %/*   ®)   é)  ∞   )*  Ö  ¢)    *  #>N]*  6arg >O	à  6str >Pä*  6arr >Q‰*   
+™  >XÖ*  a   >YF    ∞!  >ZÖ   ]*   Ö*  
+  >^ﬂ*  &max >`F    S	  >aF   &num >bË  &ops >c!*    >dà   ê*   ﬂ*   ä   â)  
+*  +   ˆ*  ‰  >U"+  „  >U5+  g!  >U&â)  %  >Z&â)  ñ  >_&â)    >d&â)  _
+  >i&â)  t  >p&â)  -  >u&â)  Œ   >z&â)  †  >&â)  L  >Ü&â)  r  >ã&â)     >ë&â)  6  >ó&â)  8	  > &â)  Z  >&â)  ı  ?O
+ú  
+∫  ?n,  ¡  ?o
+    ™  @(%,  :u  @)%,    +÷  6,  F    
+1  Ak,    Aà   *  Aà  k  A∞    
+ò   A∫,  °  AM    &key A Ì+  ¸  A!¸  
+  A"	∆  ÿ  A# ∫,    6,     A)#“,   k,  Ã,  ; F   B
+-     y  c  @
+  u    ¡  R    
+X  ÄB>-  &ldr B>-   &lit B>-  @   N-  F    
+   BÉ-  &plt B É-   Õ   B!â-  Ÿ  B"∞     }   -  
+"   4B%ƒ-  ÿ  B'ƒ-     B*N-  
+  B+N-  ( ‘-  ‘-  F     ⁄-  S  X   Ô-  F   ; 
+÷
+  4,=.  8  -;%   &mod .Í*  $†
+  /5%  (&mp 0B.  ,N  1+  0 ﬁ   =.  
+$  4§.  Ö  5
+%   (  6….  4!  8Ì.  †  :	/  
+  ;/  Å  <	)/   ﬂ  Ω.  Ω.  √.  Ö    H.   Ô-   §.  ﬂ  Ì.  Ω.  √.  M   ”    œ.  /  Í*  M     Û.  ∞   /  Í*    	/  )/  Í*    /     H H.  Ω  
+∞   +   F   t/  k   Y"  ä   <   <Ò
+  °/  mod Í*   )u   ,   <°  0#0  °  %à   d
+  'F   Ì  )F   ≈  +F   f  -F   =mtn 0t/    
+  ;?0  f  <
+?0   ü  =F   Í
+  >Ö    q   ¥      ®)  ^   W0   ‡   0  Â   n0  £   y0   ¿,   M   %   õ0   ê0  ƒ#   ¨0   °0  e  ÎÌ  ß   ˚
+'  å$  ¸'  V  ˝∞   >|  F       _   1  F    ¯0  >Ç#  	1      ?ä   	
+*      _   B1  F    21  ?k  	B1      _   j1  F   3 Z1  ?ô  
+j1     _   í1  F    Ç1  ?  )í1  H   _   ∫1  F   
+ ™1  ?®	  *∫1  ]   @  !       úA	  ∞         úBi F   ëpBret 	∞   ët  2   ‚  ñA  á*  Z+  Ä   <<           >   >     :I   W   E   ≤<  P   z+  >   Î-   >   	Î*  qú   
+c?  r	∑    
+Ì=  s	‚    
+¨   ¨        ≤   
+ì1   ú   
+◊   ¨   ¨      ◊     ›   
+ì@   Ω   œ.  xt   +     ]7  9,    ..  ÕI  d8  -   =7  „2  @  int @  ƒ9  >   ∂F  È;  *k   ßD  s8 Ù   u8    u16 !  à  s32 4  ô  u32 L  u64 _     “  >    ]:  å+  1>   ⁄?  2>   $)  D>    <  E@  Ñ-  XX   P     -A  8-      ˝<   -  €(   K  
+&  ÌD    Ÿ  –%   !Â  ‡F   .	  1   7Ò  ˜@   <˝  ƒ>   û>    ∞	±  
+·'   ±@    ˆ-   ≤ö  	CA   ∫Â  
+≈'   ªÂ   
+)J   ªÂ    Ω  ¡.   ‡  
+≈'   ·   
+_9   ‚	%    Î  
+%        Æ8  µ   Ÿ>  ∂∂  .J  ∏O   U  Ñ@  ∏'O  #8  .X  ≈E  	 ±     ã  >    P   ñ   C0  
+^
+ã  Æ;  
+	L  nE  
+
+!  D  
+
+L  E  
+4  v7  
+
+L  
+å   &  
+ç∆  .@  
+é¢   	2  
+ä(  
+°D  
+ã∆   
+¶:  
+èﬁ   ≠'  
+ê   	e=  
+∑ê  
+’<  
+∏“   
+î?  
+π¢  
+*(  
+∫“  
+83  
+ª  
+˙'  
+º  
+)  
+ΩÆ   d6  
+æ4  &  (
+/7  Å7  
+0“   »C  
+1“  	@  
+2“  d3  
+3¢  H  
+4
+∫  ÅH  
+5“  Û1  
+6“  /  
+7“  )  
+8“   âH  
+9“  $ ›7  
+≠p  4@  
+Æ“   ò7  
+Ø“  Ω>  
+∞“   (  {   
+3  p  K9  @@
+J  °8  
+Ky/   3  
+NΩ  »5  
+Q .  ¨I  
+T .  H,  
+UÓ.  |ÒH  
+VE   Ä;*  
+WE   ÑÁ1  
+Xf%  àà<  
+[v0  å∑<  
+\
+|0  ê%  
+]>   îN<  
+a÷  òkp 
+cÇ0  ¨](  
+d>   ∞”F  
+g>   ¥F1  
+hv0  ∏©C  
+i
+|0  º?  
+j ?  ¿á.  
+} ?  ¡ı4  
+Äv0  ƒ<G  
+Å
+|0  »π0  
+Ç>   Ã95  
+Ö>   –¨4  
+Ü ç0  ‘T/  
+âƒ  ÿı,  
+å“/  @ 5?  
+ç“/  0Ë=  
+ê¿-  `+E  
+í   îp0  
+ñ
+>   òÙ<  
+óΩ  ú<.  
+òì0  §NF  
+ùô0  ®M-  
+û70  ¨+  
+°§0  ∏?J  
+§Ø0  ºA  
+©  ¿˘G  
+≠á  ƒH6  
+Æ>   »d9  
+≤>   ÃÊ@  
+≥µ0  –82  
+∫>   ‘ƒ+  
+ªª0  ÿÖD  
+æ∆0  ‹%1  
+ø>   ‡&2  
+¿◊0  ‰ G  
+¡>   ËŸ,  
+“Ω  ÏÊ.  
+‘Ω  Ùá0  
+◊	-  ¸n6  
+Ÿ
+±    5  â  	∫6  G≥  
+Ÿ3  H    
+»5  IE    ã  YD  tƒ       @  ø)  ∏  œ  Ê   ¯2  á€  «?  á1€  ':  à€  ;  à6€  …/  èã  ~A  ê  ∑'  ë>    >  ö
+?  ‹-  †-  ›0  ¢
+?  W   i	   ^	  ∞9  
+i	  óC  i	  @  ë	   ˇ7  ?Ü	  Ã-  S
+ã  †<  ¿@  Î?  ¡@  BH  @  
+Õ0  Œ	  8  ‹%”	  	3  <
+  
+v>  =
+Ì   
+ëA  ><   4)  E$Â	  !“  )
+  @   √@  F6
+   
+  Ñ&  @  y0  @  ≤I  @  5F  @  ù,  @  :6  @  o=  @  ÷%  @  H  
+?  Å5  "±  *I  6@  !6  8
+?  "˘;   >   >
+
+  #`,   #ìI  #≥:  #F.  #≤C  #U3  #p%   P7  Fÿ
+  Ù5  ]\
+  KJ  ^ P     9  _ P   K9  ` ?   #
+  \
+  q
+  >    a
+  uH  c q
+  ù'  ei	  ¥4  pi	  	(<  ﬂ
+  
+‡;      
+∞2  E   
+ì0  #-  
+†J  %-  
+ 	F     
+¶J  @   
+t9  @   
+ H      $ˇ@  CQ   	A  
+F  
+
+1  à   
+≈'  à   h  ^A  
+ ™  ='     
+	x  %F    $&  h  .  @  Ô;  @  	¿I  ∑  
+E'  x    Ö?  ú  >Ÿ  35  ?ú   	òE  =Ì  %√    ‡&  IŸ  ¿?  
+ﬂ
+  6  #@  ﬂ*  $@  ûG  R@  U8  S@  
+g)  £2  5
+  	]
+  &val R    b'  F
+  	Ä
+  &val ^    n<  i
+  	%?  "¥
+  
+v>  #Ì   
+ëA  $Ω   d>  & å
+  b	◊
+  
+:  b◊
+       Á
+  >     ïJ  b8¿
+  :(  cÁ
+  "”*   >   Ü=  #8   #ù+  #ÁF  #–)  #§6  #òG  #È2   Á
+  M  >    ”*  ô=  '˜0   >   'ù  #,=   #Â,  #Z2  #°7  #=8  #Ú.  #f4  #v-     ≠  >    ù  ú)  D≠  ›9  W@  	GI  4`Ú  
+f;  aÚ   
+¡/  b   0 Ω    >    R9   @n  &x o     P   +  (>    '•=   >   Ñí  #;   #+;  #∫%  #v)  #†F  #ÅJ  #œ2  #¨&  #v4   #9  #g5  	#õ%  
+#¬H  
+#	0   '6   >   ôY  #6H   #ì5   #jF  #˚1  #u@  #K?  #ÂG  #Î&  #È'   #£H  #"D  	#>>  
+#'  
+#îH  #=+  
+#o,  #:  #qA  #ä)  #%.  #ÉF  #≠,  #<E  #qJ  #é/  #s8  #1  #≠.  #Ü:  #˜F   'y.   >   »ê  #IE   #Á:  #ù>  #”E  #E  #Õ5   	⁄5  ﬂ∏  
+¯C  Ë.    
+*,  È.    	]>  @Ï˙  
+22  Ì˙   
+¶-  Óê  (
+à%  o  8
+≠G  Ú   < Ω  
+  >    "ﬂ3   >    6  #A?   #{?  #ˇ-  #ﬂH   Õ(  $}  ≤7  @   O/  @  	?  @  22  }   Ω  ç  >    ∫*  4∆  pcp 6   Y/  "r  $Ô+  #∆  % r  ÷  >   
+ n(  '  Y/  (r   ∂5  )   r    >    "yF   >   .C  #óF   #’C  #ãE  #P(  #4A   Ñ(  Ä@g˚  F=  k{   ï&  m   ˝8  x ˚  ¬(  }§   ‹4  ~#™  $ıI  Ö∞  (›<  â   ,˜:  ¥   0wI  µ   4ÛD  ∂   8»5  ∏E   <•%  ¿   @d.  »@  D)≥/  À  @ÄGI  Œ∂  Ä†J  —   v>  ‘Ì  Ù0  ◊  @ )  ﬁ    {'  ‚   ‡(  ‰.   rD  Ì>   ¶*  Ó>   ¬:  Ô@  G  Ù	?  ‘H  ˜	?  ò0  ˘  @@´:  ˚∆  @n'  ¸÷  p “  
+  >    17  ¿@p§  )>  ql  @ ßE  r}    *  s@  (*  u¨   ,â7  å   0Œ6  ç   4Õ;  é   8-  ê@  <9  ë¥
+  @Œ=  í¥
+  LS+  ì  Xu6  ï@  \P=  ñ  `PH  ò@  dò1  õ@  h9  ú  lÄG  ù¥
+  p-  û  |l3  §   Ä≥/  Ø  @¿j8  ∞Ì  ¿]>  √∏  ƒ†J  ≈   0  «  @@ﬁ)   $ç  @´:  Àì  D  
+   ç         ∆  >   
+ o  ÷  >   
+ o  Â  (>    * >   ;  #2   #*   º<  K,  Ñ(  L,   ËH  M@    C  ¬4  (^O  4>  _O      _  >    ∏7  d¨   +C  @}  >    2  ç  >      ÷  o  £  >    	LG  æ  
+p@  
+±    I  
+@  ‹+  @  	Æ0   5  
+
+1   6o   
+ı7   7Ì  &osq  9£  
+R.   ;Ω   	>  !g  
+≤7  !o   
+R.  ! Ω  
+ı7  !!∑  &osq !#£  
+
+1  !(   	å8  "Ç  
+:  "◊
+    N'  ";g  ⁄G  "&>   '*  "Yg  N,  "Zg  ·6  "[g  
+4  "\g  $   ⁄  >        Ë7  "⁄  $     >    >     Ï  ˛.  "W  {2  #g@  ﬁ=  $ì   d(  $î   ,‰I  %P'∂  @,»3  %QL)   @R>  %æ   94  &
+@  #+  &@  (  '«>   
+Q&   É  ç<  (Ç!à  U5  (É!à  ˙?  (Ñ!à  nG  (Ö!à  π;  (Ü!à  ¥=  (á!à  J  (à!à  	=  )  
+'  )>    
+-  )¥
+   h-  3   #  !@  <  <     á    B  	{>  6w  
+Ø>  7   
+≈'  8<  
+ó<  9@   	'  Aü  
+ó,  B   
+ëA  C<   `H  Ó&w  Œ&  T@  @  »  >    F*  Ä∏  µ1  å
+ã  ˙3  ë
+   ı  
+   á   7  *>   +>.  [-  +?3  b&  +@ ∂   
+[-   .  	h/  +=g  %   
+59  +B   
+û/  +Cá   h/  +E9  ¯E  +FG  Ω-  *|>   Ÿ1  *Ä@     ß  >    v*  ,ó  §/  -Gá  h&  -HÀ   $    >   'ã5   >   -]  #w/   #dD  #^0  #◊8   K     >      =@  -d  @/  -f◊  	
+/  .	~  
+2E  .
+@   
+5D  .
+@  
+*  .@  
+RJ  .
+Ç  
+¸/  .Ç   /  é  >    ≠6  .~  u<  /   },  /   V)  0Ré  ∏?  1$ı  
+ö(  1%    
+¨1  1&ı  
+fE  1'ı    ø  	∂E  1+  
+∏?  1,ı     @   v  dA  2(
+.  !@  Q  Q  @  á    ⁄    W  	Ñ/  $2q⁄  
+•0  2sE    
+YA  2tá  
+æE  2u@  
+H-  2v
+3  
+ÔI  2wQ  
+dA  2x  
+√C  2y  
+!F  2zá  
+(F  2{á     j  	¶+  2_  
+ï%  2`
+±   
+-  2a¥
+    "   ‡   È   ]
+   Ä
+  W  1   @  2Õ&  
+∞2   =  „E  38&  P0  4!
+ã  -5cÑ  #-  5dΩ  .¡.  5eÎ   />,  ,5\  
+ü0  5]   
+≈D  5^  
+≤7  5_  
+,  5`  
+æD  5a  
+Ç.  5b?  0`  
+€'  5gE  1á8  5hU    Ñ  	‡/  5p?  
+•'  5qÌ   
+4'  5r
+é  
+ã4  5s     
+  á  U  >   ?    k  >   >    2idr 6†  
+z5  6
+   
+∫@  6>   
+4&  6>    	Ï0  Ä6‡ª  
+å0  6·¬    Ï0  6‰«   †  	,G  7R  
+2(  7S    
+%@  7U˚  
+Ç.  7[w   	™5  <7∂w  &kn 7∏G    
+†J  7π>   
+Ñ+  7ºk  
+O4  7Ω™  
+<  7æ™   
+E&  7ø“"  $
+Ω9  7¬Ω  (
+Ù6  7ƒ¥
+  0    	√8  7^ò  
+≥-  7_G     N2  X7ÅG   
+≤7  7Ç±   
+•I  7É±  
+æD  7çG   
+»5  7éE   3rb 7êø  &ns 7íO  
+õ=  7ì>    %á!  (
+ì'  7ö
+á  @&id 7úi!  H
+†J  7ù-  P
+H-  7û3  R
+ƒ<  7ü∫!  T  ò  	Ç1  7bè   &ops 7c4!   
+€/  7d?!  
+¥0  7e
+j  
+¿7  7fG    	[E  ,7€/!  
+€/  7‡π#   
+X@  7·	 #  
+5  7Ó‰#  
+X'  7
+˛#  
+èG  7Ò
+$  
+p;  7Ú	3$  
+i'  7ÙW$  
+’@  7˛	v  <  7 ?   `;  7W$  $TD  7	q$  ( è    /!  
+ú3   :!  7ki!  &ino 7r™   
+˝*  7s™   4g*  7j á!  5E!  6id 7u∂   7îµ!  6dir 7ïÕ  >=  7ñ}  ¸+  7óM    
+:   µ!  	WF  7©"  
++  7™5"   
+<;  7´Z"  
+Ù%  7≠y"  
+µJ  7Øé"  
+L+  7∞≠"  
+d<  7≤Ã"   !@  5"  w        "  !@  O"  O"  w    U"  
+p.   ;"  !@  y"  G   E   3    `"  !@  é"  G     "  !@  ≠"  G   G   E     î"  !@  Ã"  O"  G   w    ≥"   ¿!  	Æ)  T7«î#  &kn 7…G    
+∞2  7 B  
+p.  7ÀO"  
+ì'  7Ã
+á  
+Æ0  7œ÷  
+1/  7–÷  $
+ï%  7—@  8
+3  7“Ω  <
+3  7”
+  D
+’@  7’
+v  H7n7  7÷	?   L7Z?  7◊	?  L
+0-  7ÿ%û#  P 
+QI  î#   ô#  !@  ≥#  ≥#    ÿ"   §#  
+ #  ≥#    ø#  !@  ‰#  O"  á    –#  !á  ˛#  O"  ⁄    Í#  !á  $  O"  á  ⁄    $  
+3$  O"  á    #$  !Ç  W$  ≥#    v  j    9$  !@  q$  ≥#  ◊     ]$  '
+.   >   8ú$  #ÖC   #â(  #ÿ.   	¢@  8'¯$  
+í,  8(w$   
+N;  8)	%  
+DD  8*
+
+%  
+R:  8+-%  
+“9  8,8%  
+F  8-	Ô   ú$   ?   ˝$   á   %  !O  "%  "%    (%  
+i7   %   O   3%  	1  9f%  
+»5  9E    
+H-  9 3    l%  	03  $:A$&  
+»5  :BE    
+Y<  :CΩ  
+æD  :Df%  
+_<  :E<'  
+/F  :Fû'  &sd :GG   
+P8  :H«&  74  :L>    7µ+  :M>    7˘H  :N>    7¿,  :O>    7ÃD  :P>      >%   $&  	à,  9÷X&  
+ò'  9◊v&   
+ëF  9ÿö&   0&  !Ç  v&  f%  $&      ]&  !Ç  ö&  f%  $&  E   v    |&  	61  ;ª&  
+b*  ;
+±    Ô3  ;†&  	P8  <‚&  
+–3  <
+ª&    50  :%
+ã  ˚>  :)∂  	_<  4:¿<'  
+3  :¡Ω   
+*>  :¬
+Ì  
+°-  :√l%  
+ë4  :ƒ 6)  0  ˙&  	2<  :ãû'  
+X@  :å	Ø'   
+à,  :çµ'  
+X4  :é*&  
+¥H  :è*–'  
+"=  :êÂ'  
+ÖI  :ë	 (    B'  
+Ø'  f%    §'   X&  ! '   '  f%    ¯$   ª'  !O  Â'  f%    ÷'  
+ (  f%         Î'  8Ç6  î:îW(  
+A  :ïW(   
+â=  :ñg(  
+˝9  :ó@  å&buf :ò w(  ê1∫/  :ô@  ê   g(  >      w(  >    P   à(  9>   ˇ  	!/  :úΩ(  
+D9  :ù‹(   
+»5  :û˚(  
+=D  :ü%)   à(  !@  ÷(  <'  f%    ¬(  ÷(  !E   ı(  <'  f%    ·(  ı(  !@  )  <'  f%  )    (    )  )  
+,  :´X&   Ω(  bG  :Âf%  O1  :Áf%  å3  :Èf%  ƒ2  :Îf%  ≠3  :Ìf%  	À4  =1∫)  
+†J  =3>    &set =5@*  &get =7Z*  
+¯*  =9	Ô   x)  !@  ”)  E   ”)    ;*  	8  =G;*  
+»5  =HE    &mod =I+  &ops =J!!+  
+1H  =Kî  
+§5  =Lr  
+†J  =M}  %`*   Ÿ)   ø)  !@  Z*    ”)    F*  =Né*  6arg =O	á  6str =Pª*  6arr =Q+   	E  =X∂*  
+æE  =Y>    
+
+G  =Z   é*   ∂*  	K@  =^+  &max =`>    
+∏.  =a>   &num =b—  &ops =c!!+  
+(  =dá   ¡*   +   â   ∫)  ;*  2+   '+  %9  =U"2+  >  =U52+  ƒF  =U&∫)  aJ  =Z&∫)  Ã7  =_&∫)  H)  =d&∫)  µ2  =i&∫)  ü;  =p&∫)  T6  =u&∫)  7-  =z&∫)  ◊:  =&∫)  íD  =Ü&∫)  ù?  =ã&∫)  p1  =ë&∫)  w:  =ó&∫)  ù.  = &∫)   '  =&∫)  5  >O
+?  	Â>  >n9,  
+Ï<  >o
+±    (  ?(V,  :†=  ?)V,    +ø  g,  >    	`@  @ú,  
+_9  @á   
+YA  @á  
+€&  @@   	-  @Î,  
+»5  @E    &key @ ,  
+)7  @!ƒ  
+z&  @"	-  
+7  @# Î,    g,  A:  @)#-   ú,  ˝,  ; >   A
+G-  #c1   #…1  #é=  #ñ2  #ú4  #MA  # D  #¬&    	4  ÄAo-  &ldr Ao-   &lit Ao-  @ ™  -  >    	W1  A¥-  &plt A ¥-   
+=&  A!∫-  
+>  A"@    ú   G-  	yE  4A%ı-  
+ˇ5  A'ı-   
+I;  A*-  
+T/  A+-  ( .  .  >     
+.  
+î8  P    .  >   ; 	&0  4
+,n.  
+°-  
+-l%   &mod 
+.+  $
+/  
+/f%  (&mp 
+0s.  ,
+y;  
+1  0 
+
+7   n.  	fI  
+4’.  
+¸+  
+5>%   
+ò'  
+6˙.  
+ëF  
+8/  
+œ@  
+:	4/  
+k0  
+;I/  
+¯*  
+<	Z/   !Ç  Ó.  Ó.  Ù.      y.    .   ’.  !Ç  /  Ó.  Ù.  E   v     /  
+4/  +  E     $/  !@  I/  +    :/  
+Z/  +    O/  G5  
+H y.  ‰4  
+@  "î-   >   
+•/  #í6   #∂G  #˙%  #¨(   <G3  
+“/  mod 
++   )†=  
+ 9,   <‚8  0
+#70  –C  
+%á   ¥0  
+'>   /4  
+)>   Ï5  
++>   ä>  
+->   =mtn 
+0•/   n2  
+;p0  ß8  
+<
+p0    <  
+=>   @3  
+>    ê   ≥   •   Ÿ)  
+â;   à0   ù
+   70  
+=   ü0  
+˚(   ™0   Ò,   E   
+f:   Ã0   ¡0  
+I   ›0   “0  ª3  
+Î÷  F  
+˚<'  ◊I  
+¸B'  ó9  
+˝@  >BK1  
+ê2  B7   :°E  BP1  :»6  B`1   1    `1  >    P   p1  >     ?\.  BK1      W   ì1  >   , É1  ?·C  Bì1  l   W   ª1  >   
+ ´1  ?ªJ  B	ª1  ô   @  B
+    W   Ò1  >    ·1  A‹D  BÒ1  ®    %
+U  $ 
+
+>
+  & I  5 I  I  ! I/
+    
+
+I   :
+;
+9
+I  	$ 
+
+>
+  
+ :
+;
+9
+I  
+
+
+:
+;
+9
+  
+ :
+;
+9
+I8
+  
+
+
+:
+;
+9
+  
+
+à
+:
+;
+9
+  '   I   
+
+  
+à
+:
+;9
+  
+ :
+;9
+I8
+  
+ :
+;9
+I8
+  
+ :
+;9
+Ià
+8  
+ :
+;9
+I8  4 :
+;
+9
+I?<   '   'I  !   4 :
+;9
+I?<   <  'I  >
+
+
+I:
+;9
+  ( 
+   
+
+:
+;9
+  !&   "4 :
+;
+9
+I?  #
+
+:
+;
+9
+  $
+ :
+;
+9
+I  %
+ I8
+  &
+ :
+;
+9
+I8
+  '>
+
+
+I:
+;
+9
+  (! I  )
+ :
+;9
+Ià
+8
+  *>
+
+
+I:
+;9
+  +Ià
+  ,4 :
+;
+9
+I?à
+<  -
+
+à
+:
+;
+9
+  .
+ :
+;
+9
+Ià
+  /
+à
+:
+;
+9
+  0
+ Ià
+8
+  1
+ :
+;
+9
+I8  2
+
+:
+;
+9
+  3
+ :
+;
+9
+Ià
+8
+  4
+
+:
+;
+9
+  5
+ I  6
+ :
+;
+9
+I  7
+ :
+;
+9
+I
+
+
+
+
+8
+  8
+:
+;
+9
+  9! I/  :
+ :
+;
+9
+Ià
+8
+  ;>
+
+
+I:
+;
+9
+  <
+
+à
+:
+;9
+  =
+ :
+;9
+Ià
+8
+  >4 :
+;
+9
+I  ?4 :
+;
+9
+Ià
+  @. :
+;
+9
+'@ñB  A.:
+;
+9
+'I@ñB  B4 :
+;
+9
+I   %
+  $ 
+
+>
+  & I  5 I  I  ! I/
+    
+
+I  4 :
+;
+9
+I?<  	
+
+:
+;
+9
+  
+
+ :
+;
+9
+I8
+  
+'   I  
+ <   :
+;
+9
+I  $ 
+
+>
+   :
+;
+9
+I   '  
+
+:
+;
+9
+  
+
+à
+:
+;
+9
+  &   4 :
+;9
+I?<  !   
+
+:
+;
+9
+  
+ :
+;
+9
+I  
+
+:
+;9
+  
+ :
+;9
+I8
+   
+
+  
+à
+:
+;9
+  
+ :
+;9
+I8
+  
+ :
+;9
+Ià
+8  
+ :
+;9
+I8    'I  !'I  ">
+
+
+I:
+;9
+  #( 
+  $4 :
+;
+9
+I?  %
+ I8
+  &
+ :
+;
+9
+I8
+  '>
+
+
+I:
+;
+9
+  (! I  )
+ :
+;9
+Ià
+8
+  *>
+
+
+I:
+;9
+  +Ià
+  ,4 :
+;
+9
+I?à
+<  -
+
+à
+:
+;
+9
+  .
+ :
+;
+9
+Ià
+  /
+à
+:
+;
+9
+  0
+ Ià
+8
+  1
+ :
+;
+9
+I8  2
+
+:
+;
+9
+  3
+ :
+;
+9
+Ià
+8
+  4
+
+:
+;
+9
+  5
+ I  6
+ :
+;
+9
+I  7
+ :
+;
+9
+I
+
+
+
+
+8
+  8
+:
+;
+9
+  9! I/  :
+ :
+;
+9
+Ià
+8
+  ;>
+
+
+I:
+;
+9
+  <
+
+à
+:
+;9
+  =
+ :
+;9
+Ià
+8
+  >
+
+à
+:
+;
+9
+  ?4 :
+;
+9
+Ià
+  @4 G:
+;
+9
+  A4 :
+;
+9
+I   $                                      2                                    |   Û  ˚
+      /home/artem/lab6 ./include/uapi/asm-generic ./include/asm-generic ./include/linux ./arch/arm/include/asm ./include/uapi/linux  hello2.c   int-ll64.h   int-ll64.h   posix_types.h   types.h   module.h   export.h   barrier.h   hwcap.h   atomic-long.h   init.h   printk.h   notifier.h   kernel.h   bug.h   time.h   page.h   memory.h   spinlock_types.h   lockdep.h   spinlock_types.h   time.h   highuid.h   uidgid.h   wait.h   nodemask.h   mmzone.h   osq_lock.h   debug_locks.h   mutex.h   rwsem.h   cpumask.h   rcupdate.h   timex.h   jiffies.h   timekeeping.h   timer.h   workqueue.h   completion.h   smp.h   smp.h   percpu.h   percpu.h   topology.h   arch_topology.h   gfp.h   rbtree.h   sysctl.h   umh.h   kmod.h   elf.h   elf.h   elf.h   radix-tree.h   idr.h   kernfs.h   kobject_ns.h   sysfs.h   kobject.h   refcount.h   kref.h   moduleparam.h   jump_label.h   rbtree_latch.h   tracepoint-defs.h   module.h   thread_info.h         jÿ <f J f, J# f	KÿJ/Kg G f fl/      !Kg ˝   ˜  ˚
+      ./arch/arm/include/asm ./include/uapi/asm-generic ./include/asm-generic ./include/linux ./include/uapi/linux /home/artem/lab6  hwcap.h   page.h   int-ll64.h   int-ll64.h   posix_types.h   barrier.h   types.h   memory.h   atomic-long.h   elf.h   elf.h   elf.h   module.h   export.h   init.h   printk.h   notifier.h   kernel.h   bug.h   time.h   spinlock_types.h   lockdep.h   spinlock_types.h   time.h   highuid.h   uidgid.h   wait.h   nodemask.h   mmzone.h   osq_lock.h   debug_locks.h   mutex.h   rwsem.h   cpumask.h   rcupdate.h   timex.h   jiffies.h   timekeeping.h   timer.h   workqueue.h   completion.h   smp.h   smp.h   percpu.h   percpu.h   topology.h   arch_topology.h   gfp.h   rbtree.h   sysctl.h   umh.h   kmod.h   radix-tree.h   idr.h   kernfs.h   kobject_ns.h   sysfs.h   kobject.h   refcount.h   kref.h   moduleparam.h   jump_label.h   rbtree_latch.h   tracepoint-defs.h   module.h   hello2.mod.c   thread_info.h    SYSTEM_SUSPEND num_syms inactive_age event NR_BOUNCE nr_isolate_pageblock NR_ZONE_INACTIVE_ANON gid_t sysctl_panic_on_stackoverflow mkdir MODULE_STATE_GOING _Bool d_val elf32_shdr arch_spinlock_t idr_next plt_ent syscall_ops workqueue_struct pgdir pcpu_unit_offsets unregfunc oops_in_progress nr_reserved_highatomic NR_ZONE_WRITE_PENDING ARM_SEC_MAX movable_zone prio spinlock_t NR_SLAB_UNRECLAIMABLE WORKINGSET_NODERECLAIM done blocking_notifier_head gfp_mask tickets raw_lock cpumask_t seq_start kuid_t read vm_numa_stat compact_cached_free_pfn priv show hex_asc xa_lock Elf32_Dyn reset_devices next param_ops_string slots counter NR_ISOLATED_ANON st_other sysctl_timer_migration latch_tree_node st_size subdirs _unused_nodemask_arg_ ZONE_MOVABLE num_kp tick_nsec per_cpu_nodestat elem zone KOBJ_NS_TYPE_NET __rb_parent_color MODULE_STATE_UNFORMED zone_pgdat per_cpu_pages __UNIQUE_ID_counttype18 bool compact_cached_migrate_pfn module_notes_attrs sh_addralign st_shndx __kernel_size_t panic_notifier_list param_ops_int gfp_allowed_mask user_namespace NR_ZONE_ACTIVE_ANON NR_WRITEBACK_TEMP migratetype_names kernfs_open_file initcall_entry_t N_HIGH_MEMORY per_cpu_nodestats percpu_drift_mark MAX_ZONELISTS socket_id node_mem_map __cpu_possible_mask srcversion sysctl_lowmem_reserve_ratio refs kernfs_node_id __per_cpu_offset compact_defer_shift per_cpu_pageset nr_zones node_states overflowgid cpu_user_fns free generation sect_attrs __s8 remount_fs persistent_clock_is_local NR_FILE_MAPPED rename kswapd /home/artem/repos/linux-stable elf_hwcap ino_idr __kernel_uid32_t N_ONLINE ctl_table_poll state_in_sysfs trace_bprintk_fmt_start debug_locks_silent vm_stat_diff attr exceptional kobj_sysfs_ops modinfo_attrs recent_scanned __u8 radix_tree_node __cpu_online_mask SYSTEM_BOOTING NR_FILE_PAGES freq_scale sysfs_ops type rwsem panic_on_io_nmi NR_SHMEM_PMDMAPPED state_remove_uevent_sent source_list MIGRATE_MOVABLE core_layout __param_count tracepoint kcompactd wait node_id private_list vm_ops param_ops_ullong mode core_kallsyms mpu_rgn_info notifier_fn_t MIGRATE_TYPES __kernel_loff_t module_state kobj reclaim_stat target_kn setup_max_cpus devkmsg_log_str late_time_init elf_hwcap2 atomic_t WMARK_HIGH kobj_ns_type prove_locking NR_SHMEM unsigned char bug_table SYSTEM_HALT wait_list initialized seq_file hello2_init lru_list root async_probe_requested param_array_ops NR_WRITTEN elemsize callback_head cpu_user KOBJ_NS_TYPES target_list MIGRATE_CMA cpu_bit_bitmap __UNIQUE_ID_author21 cputopo_arm sh_info kset_uevent_ops prealloc_mutex pcpu_chosen_fc high init stat_threshold secondary_data PCPU_FC_AUTO ctl_table NR_VMSCAN_WRITE stack pcpu_base_addr _pad1_ buflen nr_free boot_command_line open radix_tree_root drivers_dir core_sibling NR_VM_ZONE_STAT_ITEMS _pad2_ module_kobject uevent_helper elf_platform modprobe_path PCPU_FC_PAGE test num_bugs panic_timeout exit bitmap line _pad3_ shift procname mutex size num_gpl_future_syms file_operations initcall_debug ida_bitmap migratetype attribute owner NR_DIRTIED size_t num_trace_events refcount_struct gpl_syms mm_kobj mod_plt_sec ARM_SEC_INIT param_ops_invbool kernfs_elem_attr page kcompactd_max_order rb_right numa_zonelist_order ARM_SEC_DEVINIT __boot_cpu_id holders_dir sh_link NR_INACTIVE_FILE ZONELIST_FALLBACK dynamic trace_evals lists num_trace_bprintk_fmt kernfs_node MIGRATE_RECLAIMABLE mod_kallsyms rcu_scheduler_active ARM_SEC_EXIT init_user_ns file param_ops_uint power_kobj NR_ZONE_UNEVICTABLE __s32 NR_NODE_STATES __con_initcall_start _DYNAMIC list atomic_notifier_head kobject st_info strtab mod_tree_node SYSTEM_RESTART sh_addr totalreserve_pages prealloc_buf hypervisor_kobj kernfs_open_node firmware_kobj module_mutex jiffies refcount value zone_watermarks __UNIQUE_ID_count19 refcount_t contig_page_data __cpu_active_mask state_initialized text_size timekeeping_suspended last_ino /home/artem/lab6/hello2.c default_attrs MIGRATE_ISOLATE NR_MLOCK plt_entries rnode uevent_ops ARM_SEC_DEVEXIT extable hex_asc_upper zonelist kernel_param_ops pageset modules_disabled gpl_future_syms seq_show __this_module static_key_initialized rlock num_exentries module_uevent system_highpri_wq NR_KERNEL_STACK_KB idr_rt panic_cpu pcpu_fc NR_INACTIVE_ANON level kernfs_root vm_node_stat_diff name NR_LRU_LISTS zone_reclaim_stat ro_size taint_flag unwind overflowuid node_stat_item early_boot_irqs_disabled panic_on_warn percpu_size param_ops_ulong Elf32_Sym refcnt kswapd_order kobj_uevent_env MODULE_STATE_LIVE N_MEMORY cpu_topology kernel_symbol node_present_pages __cpu_present_mask deactivate_waitq funcs module_param_attrs total_cpus regfunc pglist_data short unsigned int system_state signed char sock mmapped Elf32_Word sh_name node_start_pfn MIGRATE_PCPTYPES count mem_map notify_next param_ops_ushort cpu_all_bits wait_lock console_printk N_POSSIBLE kmsg_fops arch_phys_to_idmap_offset MIGRATE_HIGHATOMIC kref fs_overflowgid __u16 lru_lock NR_VMSCAN_IMMEDIATE tags cpumask unwind_table state symtab __pv_phys_pfn_offset kernfs_elem_symlink PCPU_FC_NR module_layout kernel_param lowmem_reserve NR_PAGETABLE kswapd_wait __start___param swapper_pg_dir filter module zone_padding func num_tracepoints tz_dsttime kcompactd_classzone_idx module_sysfs_initialized linux_banner supers __u32 c_false initial_ns page_group_by_mobility_disabled envp_idx kernfs_iattrs bits NR_FILE_DIRTY __security_initcall_start tracepoint_ptr_t netlink_ns long int trace_event_call param_ops_bint NR_INDIRECTLY_RECLAIMABLE_BYTES notifier_block vm_stat SYSTEM_RUNNING compact_order_failed param_ops_charp LRU_ACTIVE_ANON managed_pages NR_FREE_PAGES __security_initcall_end NR_ZONE_LRU_BASE show_options core hello2_exit current_may_mount write free_list seq_stop kobj_completion exception_table_entry param_ops_long Elf32_Addr system_freezable_wq node_spanned_pages bug_addr __u64 lock_stat system_states __kernel_ssize_t next_generation bug_entry kobj_type long unsigned int param_lock entry kset show_path kgid_t cpu_scale prealloc syms system_wq priority printk_delay_msec char crcs zoneref iattr num_symtab st_name zone_start_pfn enabled bug_list umode_t completion module_sect_attrs namespace MIGRATE_UNMOVABLE symlink watermark kswapd_classzone_idx elf32_sym sysctl_panic_on_rcu_stall envp ARM_SEC_CORE hash node zone_stat_item system_power_efficient_wq pfmemalloc_wait tick_usec arch cpu_copy_user_highpage plt_count __stop___param rw_semaphore list_lock _zonerefs __UNIQUE_ID_license20 WORKINGSET_ACTIVATE preset_lpj lruvec wait_queue_head_t lock ro_after_init_size LRU_INACTIVE_FILE notifier_call gfp_t rodata_enabled __pv_offset static_key node_zones uevent_seqnum batch using_gplonly_symbols wait_queue_head init_layout WMARK_MIN NR_UNEVICTABLE released cpu_clear_user_highpage WMARK_LOW raw_spinlock_t st_value param_ops_bool_enable_only rb_node sys_tz __con_initcall_end __kernel_gid32_t dmesg_restrict system_long_wq d_un sh_flags sysctl_mount_point children d_ptr pcpu_fc_names kparam_array release tracepoint_func tail NR_ACTIVE_FILE __pv_table_end vm_area_struct kobj_ns_type_operations idr_base panic_blink setup atomic_write_len tracepoints_ptrs ssize_t current_stack_pointer args argv __raw_tickets soc_mb __MAX_NR_ZONES list_head ARM_SEC_HOT data slock proc_handler NR_WRITEBACK saved_command_line head GNU C89 8.3.0 -mlittle-endian -mabi=aapcs-linux -mfpu=vfp -marm -mfloat-abi=soft -mtls-dialect=gnu -march=armv7-a -g -O2 -O0 -std=gnu90 -fno-strict-aliasing -fno-common -fshort-wchar -fno-PIE -fno-dwarf2-cfi-asm -fno-ipa-sra -funwind-tables -fno-delete-null-pointer-checks -fstack-protector-strong -fno-var-tracking-assignments -fno-strict-overflow -fno-merge-all-constants -fmerge-constants -fstack-check=no -fconserve-stack -fno-omit-frame-pointer -fno-inline --param allow-store-data-races=0 KOBJ_NS_TYPE_NONE linux_proc_banner gpl_crcs SYSTEM_POWER_OFF poll sh_type base ZONE_NORMAL recent_rotated ARM_SEC_UNLIKELY Elf32_Off WORKINGSET_REFAULT core_id uevent grab_current_ns mmap initcall_t PCPU_FC_EMBED compact_considered trace_events param_ops_bool d_tag long long unsigned int parent offset uevent_suppress uid_t present_pages kparam_string Elf32_Sword LRU_UNEVICTABLE taints thread_id NR_ANON_THPS LRU_INACTIVE_ANON kernfs_ops rb_left Elf32_Half mod_arch_specific ZONE_HIGHMEM spinlock node_zonelists rb_root maxlen atomic_long_t LRU_ACTIVE_FILE usermodehelper_table pen_release module_kset drop_ns timezone extra1 extra2 ktype panic_on_unrecovered_nmi kallsyms kernfs_syscall_ops NR_ACTIVE_ANON zone_type NR_SHMEM_THPS store ZONE_DMA NR_ZONE_INACTIVE_FILE long long int param_ops_byte num_gpl_syms loff_t N_NORMAL_MEMORY NR_VM_NODE_STAT_ITEMS string compact_blockskip_flush kernfs_elem_dir gpl_future_crcs optimistic_spin_queue kernel_kobj system_unbound_wq kcompactd_wait seq_next N_CPU fs_overflowuid refaults MODULE_STATE_COMING num_trace_evals nr_cpu_ids NR_SLAB_RECLAIMABLE percpu task_struct sh_offset crash_kexec_post_notifiers perm NR_LRU_BASE kptr_restrict kswapd_failures reboot_notifier_list taint_flags sh_size sh_entsize NR_ANON_MAPPED NR_ISOLATED_FILE child_ns_type NR_FREE_CMA_PAGES contiguous __param_str_count NR_WMARK zone_idx version state_add_uevent_sent trace_eval_map debug_locks root_mountflags unsigned int free_area vm_operations_struct module_attribute spanned_pages get_ownership SYSTEM_SCHEDULING active mkobj panic_on_oops raw_spinlock short int module_ktype jiffies_64 child pageblock_flags system_freezable_power_efficient_wq prev __pv_table_begin notes_attrs c_true thread_sibling param_ops_short NR_UNSTABLE_NFS NR_ZONE_ACTIVE_FILE nodemask_t flags tz_minuteswest rmdir SYSTEM_SUSPEND num_syms inactive_age event NR_BOUNCE nr_isolate_pageblock NR_ZONE_INACTIVE_ANON gid_t sysctl_panic_on_stackoverflow mkdir MODULE_STATE_GOING _Bool d_val elf32_shdr arch_spinlock_t idr_next plt_ent syscall_ops workqueue_struct pgdir pcpu_unit_offsets unregfunc oops_in_progress nr_reserved_highatomic NR_ZONE_WRITE_PENDING ARM_SEC_MAX movable_zone prio spinlock_t NR_SLAB_UNRECLAIMABLE WORKINGSET_NODERECLAIM done blocking_notifier_head gfp_mask tickets raw_lock cpumask_t seq_start kuid_t read vm_numa_stat compact_cached_free_pfn priv show hex_asc xa_lock Elf32_Dyn reset_devices next param_ops_string slots counter NR_ISOLATED_ANON st_other sysctl_timer_migration latch_tree_node st_size subdirs _unused_nodemask_arg_ ZONE_MOVABLE num_kp tick_nsec per_cpu_nodestat elem zone KOBJ_NS_TYPE_NET __rb_parent_color MODULE_STATE_UNFORMED zone_pgdat per_cpu_pages bool compact_cached_migrate_pfn module_notes_attrs sh_addralign st_shndx __kernel_size_t panic_notifier_list param_ops_int gfp_allowed_mask user_namespace NR_ZONE_ACTIVE_ANON NR_WRITEBACK_TEMP migratetype_names kernfs_open_file initcall_entry_t N_HIGH_MEMORY per_cpu_nodestats percpu_drift_mark MAX_ZONELISTS socket_id node_mem_map __cpu_possible_mask srcversion sysctl_lowmem_reserve_ratio refs kernfs_node_id __per_cpu_offset /home/artem/lab6/hello2.mod.c compact_defer_shift per_cpu_pageset nr_zones node_states overflowgid cpu_user_fns free generation sect_attrs __s8 remount_fs persistent_clock_is_local NR_FILE_MAPPED rename kswapd /home/artem/repos/linux-stable elf_hwcap ino_idr __kernel_uid32_t N_ONLINE ctl_table_poll state_in_sysfs trace_bprintk_fmt_start debug_locks_silent vm_stat_diff attr exceptional kobj_sysfs_ops modinfo_attrs recent_scanned __u8 radix_tree_node __cpu_online_mask SYSTEM_BOOTING NR_FILE_PAGES freq_scale sysfs_ops type rwsem panic_on_io_nmi NR_SHMEM_PMDMAPPED state_remove_uevent_sent source_list MIGRATE_MOVABLE core_layout tracepoint kcompactd wait node_id private_list vm_ops param_ops_ullong mode core_kallsyms mpu_rgn_info notifier_fn_t MIGRATE_TYPES __kernel_loff_t module_state kobj reclaim_stat target_kn setup_max_cpus devkmsg_log_str late_time_init elf_hwcap2 atomic_t WMARK_HIGH kobj_ns_type prove_locking NR_SHMEM unsigned char bug_table SYSTEM_HALT wait_list _note_6 initialized seq_file lru_list root async_probe_requested param_array_ops NR_WRITTEN elemsize callback_head cpu_user KOBJ_NS_TYPES target_list MIGRATE_CMA cpu_bit_bitmap cputopo_arm sh_info kset_uevent_ops prealloc_mutex pcpu_chosen_fc high init stat_threshold secondary_data PCPU_FC_AUTO ctl_table NR_VMSCAN_WRITE stack pcpu_base_addr _pad1_ buflen nr_free boot_command_line open radix_tree_root drivers_dir core_sibling NR_VM_ZONE_STAT_ITEMS _pad2_ module_kobject uevent_helper elf_platform modprobe_path PCPU_FC_PAGE test num_bugs panic_timeout exit bitmap line _pad3_ shift procname mutex size num_gpl_future_syms file_operations initcall_debug ida_bitmap migratetype attribute owner NR_DIRTIED size_t num_trace_events refcount_struct gpl_syms mm_kobj mod_plt_sec ARM_SEC_INIT param_ops_invbool kernfs_elem_attr page kcompactd_max_order rb_right numa_zonelist_order ARM_SEC_DEVINIT __boot_cpu_id holders_dir sh_link NR_INACTIVE_FILE ZONELIST_FALLBACK dynamic trace_evals lists num_trace_bprintk_fmt kernfs_node MIGRATE_RECLAIMABLE mod_kallsyms rcu_scheduler_active _nhdr ARM_SEC_EXIT init_user_ns file param_ops_uint power_kobj NR_ZONE_UNEVICTABLE __s32 NR_NODE_STATES __con_initcall_start _DYNAMIC list atomic_notifier_head kobject st_info strtab mod_tree_node SYSTEM_RESTART sh_addr totalreserve_pages prealloc_buf hypervisor_kobj kernfs_open_node firmware_kobj module_mutex jiffies refcount value zone_watermarks refcount_t contig_page_data __cpu_active_mask state_initialized text_size timekeeping_suspended last_ino default_attrs MIGRATE_ISOLATE NR_MLOCK plt_entries rnode uevent_ops ARM_SEC_DEVEXIT extable hex_asc_upper zonelist kernel_param_ops pageset modules_disabled gpl_future_syms seq_show __this_module static_key_initialized rlock num_exentries module_uevent system_highpri_wq NR_KERNEL_STACK_KB idr_rt panic_cpu pcpu_fc NR_INACTIVE_ANON level kernfs_root vm_node_stat_diff name NR_LRU_LISTS zone_reclaim_stat ro_size taint_flag unwind overflowuid node_stat_item early_boot_irqs_disabled panic_on_warn percpu_size param_ops_ulong Elf32_Sym refcnt kswapd_order kobj_uevent_env MODULE_STATE_LIVE N_MEMORY cpu_topology kernel_symbol _desc node_present_pages __cpu_present_mask deactivate_waitq funcs module_param_attrs total_cpus regfunc pglist_data short unsigned int system_state signed char sock mmapped Elf32_Word sh_name node_start_pfn n_descsz MIGRATE_PCPTYPES count mem_map notify_next param_ops_ushort elf32_note cpu_all_bits wait_lock console_printk N_POSSIBLE kmsg_fops arch_phys_to_idmap_offset MIGRATE_HIGHATOMIC kref fs_overflowgid __u16 lru_lock NR_VMSCAN_IMMEDIATE tags cpumask unwind_table state symtab __pv_phys_pfn_offset kernfs_elem_symlink PCPU_FC_NR module_layout kernel_param lowmem_reserve NR_PAGETABLE kswapd_wait __start___param swapper_pg_dir filter module zone_padding func num_tracepoints tz_dsttime kcompactd_classzone_idx module_sysfs_initialized linux_banner supers __u32 c_false initial_ns page_group_by_mobility_disabled envp_idx kernfs_iattrs bits NR_FILE_DIRTY __security_initcall_start tracepoint_ptr_t netlink_ns long int trace_event_call param_ops_bint NR_INDIRECTLY_RECLAIMABLE_BYTES d_un vm_stat SYSTEM_RUNNING compact_order_failed param_ops_charp LRU_ACTIVE_ANON managed_pages NR_FREE_PAGES __security_initcall_end NR_ZONE_LRU_BASE show_options core current_may_mount write free_list seq_stop kobj_completion exception_table_entry param_ops_long Elf32_Addr system_freezable_wq node_spanned_pages bug_addr __u64 lock_stat system_states __kernel_ssize_t next_generation bug_entry kobj_type long unsigned int param_lock entry kset show_path kgid_t cpu_scale prealloc syms system_wq priority printk_delay_msec char crcs zoneref iattr num_symtab st_name zone_start_pfn enabled bug_list umode_t completion module_sect_attrs namespace MIGRATE_UNMOVABLE symlink watermark kswapd_classzone_idx elf32_sym sysctl_panic_on_rcu_stall envp ARM_SEC_CORE hash node zone_stat_item system_power_efficient_wq pfmemalloc_wait tick_usec arch cpu_copy_user_highpage plt_count __stop___param rw_semaphore list_lock _zonerefs WORKINGSET_ACTIVATE preset_lpj lruvec wait_queue_head_t lock notifier_block ro_after_init_size LRU_INACTIVE_FILE notifier_call n_type gfp_t rodata_enabled __pv_offset static_key node_zones uevent_seqnum batch using_gplonly_symbols wait_queue_head init_layout WMARK_MIN NR_UNEVICTABLE released cpu_clear_user_highpage WMARK_LOW raw_spinlock_t st_value param_ops_bool_enable_only rb_node sys_tz __con_initcall_end __kernel_gid32_t dmesg_restrict system_long_wq sh_flags sysctl_mount_point children d_ptr n_namesz pcpu_fc_names kparam_array release tracepoint_func tail NR_ACTIVE_FILE __pv_table_end vm_area_struct kobj_ns_type_operations idr_base panic_blink setup atomic_write_len tracepoints_ptrs ssize_t current_stack_pointer args argv __raw_tickets soc_mb __MAX_NR_ZONES list_head ARM_SEC_HOT data slock proc_handler NR_WRITEBACK saved_command_line head GNU C89 8.3.0 -mlittle-endian -mabi=aapcs-linux -mfpu=vfp -marm -mfloat-abi=soft -mtls-dialect=gnu -march=armv7-a -g -O2 -O0 -std=gnu90 -fno-strict-aliasing -fno-common -fshort-wchar -fno-PIE -fno-dwarf2-cfi-asm -fno-ipa-sra -funwind-tables -fno-delete-null-pointer-checks -fstack-protector-strong -fno-var-tracking-assignments -fno-strict-overflow -fno-merge-all-constants -fmerge-constants -fstack-check=no -fconserve-stack -fno-omit-frame-pointer -fno-inline --param allow-store-data-races=0 KOBJ_NS_TYPE_NONE linux_proc_banner gpl_crcs SYSTEM_POWER_OFF poll sh_type base ZONE_NORMAL __UNIQUE_ID_vermagic18 recent_rotated ARM_SEC_UNLIKELY Elf32_Off WORKINGSET_REFAULT core_id uevent grab_current_ns mmap initcall_t PCPU_FC_EMBED compact_considered trace_events param_ops_bool d_tag long long unsigned int parent offset uevent_suppress __module_depends uid_t present_pages kparam_string Elf32_Sword LRU_UNEVICTABLE taints thread_id NR_ANON_THPS LRU_INACTIVE_ANON kernfs_ops rb_left Elf32_Half mod_arch_specific ZONE_HIGHMEM spinlock _name node_zonelists rb_root maxlen atomic_long_t LRU_ACTIVE_FILE usermodehelper_table pen_release module_kset drop_ns timezone extra1 extra2 ktype panic_on_unrecovered_nmi kallsyms kernfs_syscall_ops NR_ACTIVE_ANON zone_type NR_SHMEM_THPS store ZONE_DMA NR_ZONE_INACTIVE_FILE long long int param_ops_byte num_gpl_syms loff_t N_NORMAL_MEMORY NR_VM_NODE_STAT_ITEMS string compact_blockskip_flush kernfs_elem_dir gpl_future_crcs optimistic_spin_queue kernel_kobj system_unbound_wq kcompactd_wait seq_next N_CPU fs_overflowuid refaults MODULE_STATE_COMING num_trace_evals nr_cpu_ids NR_SLAB_RECLAIMABLE percpu task_struct sh_offset crash_kexec_post_notifiers perm NR_LRU_BASE kptr_restrict kswapd_failures reboot_notifier_list taint_flags sh_size sh_entsize NR_ANON_MAPPED NR_ISOLATED_FILE child_ns_type NR_FREE_CMA_PAGES contiguous NR_WMARK zone_idx version state_add_uevent_sent trace_eval_map debug_locks root_mountflags unsigned int free_area vm_operations_struct module_attribute spanned_pages get_ownership SYSTEM_SCHEDULING active mkobj panic_on_oops raw_spinlock short int module_ktype jiffies_64 child pageblock_flags system_freezable_power_efficient_wq prev __pv_table_begin notes_attrs c_true thread_sibling param_ops_short NR_UNSTABLE_NFS NR_ZONE_ACTIVE_FILE nodemask_t flags tz_minuteswest rmdir __UNIQUE_ID_name19                                                                                                                    	              
+                            
+                                                                                                                                                                                                                                 "              $              %              '              )              +             Òˇ                             l   -    
+ 0   ô       
+                  •         
+ C   ®       
+ T            Òˇ              w                          ]                         	 o           	 }           
+ ï      4    
+               ©              Æ   $          ≥              ∂              L                        ≥   P                                      ¬   T          ≥              «                                        ”   H       
+ È   ]       
+                            
+              
+ ˛              
+      @               *          6             B             I              hello2.mod.c $d _note_6 __UNIQUE_ID_vermagic18 __UNIQUE_ID_name19 __module_depends hello2.c __param_str_count __param_count __UNIQUE_ID_counttype18 __UNIQUE_ID_count19 .LC0 .LC1 $a hello2_init .LC2 hello2_exit __UNIQUE_ID_license20 __UNIQUE_ID_author21 param_ops_uint __this_module cleanup_module init_module print_hello printk __aeabi_unwind_cpp_pr1    +*     ,*     +2      ,2  $   J  (   +*  ,   ,*  P   +*  T   ,*  d   +*  h   ,*  x   +*  |   ,*  å   +*  ê   ,*  ú   +3  †   ,3  §   J  ¥   I  ‹   +*  ‡   ,*     +;     ,;     J           F     E           *       K     *
+      *       K     *
+           
+  ÿ   H  ¸  G            @     D                              !     (     I     [     e     s     x     Ü     ç     í     †     •     Ω     À     –     ﬁ     E    J    V    b    n    z    ë    ù    ´    ∞    º    »    ‘    ‡    Ï                (    5    I    W    d    ã    õ    ©    ∑    ≈    ”    ·    Ô    ˝    
+        '    5    P    ^    l    z    à    ñ    §    ≤    ¿    Œ    ‹    Í    ¯            '    6    E    T    c    r    Å    ê    ü    Æ    Ω    Ã    €    Í    ˘            &    5    D    S    b    q    Å    ç    ö    ß    ª    Õ    Ÿ    Â    Ò            +    7    C    Z    f    r    ~    ä    ñ    ≤    æ    ’    ·    Ì    ˘                   )     6     C     Q     m     Ä     ç     ö     ß     ¥     ¡     Œ     €     Ë     ı                 /    5    ;    A    G    M    S    Z    g    u    É    ë    ∫    «    ‘    ·    Ó    ˚    	    	    #	    0	    =	    K	    X	    e	    â	    ¥	    ø	    À	    ◊	    „	    ˆ	    
+    
+    
+    &
+    3
+    @
+    W
+    c
+    Ä
+    å
+    ò
+    §
+    ±
+    ø
+    ‘
+    ·
+    ı
+    
+    
+
+    
+    %
+    1
+    =
+    B
+    e
+    à
+    î
+    °
+    Æ
+    º
+    —
+    Ô
+    ˚
+                  &    ,    2    8    >    U    b    t    z    Ä    Ü    å    í    ò    û    ∫    ∆    “    ﬂ    Ï    
+
+    3
+    E
+    K
+    Q
+    W
+    ]
+    c
+    i
+    o
+    u
+    {
+    Å
+    á
+    ç
+    ì
+    ö
+    ¨
+    ≤
+    ∏
+    æ
+    ƒ
+     
+    –
+    ÷
+    ‹
+    ‚
+    Ë
+    Ó
+    Ù
+    ˙
+                             $    *    0    6    <    B    H    N    T    Z    a    s    y        Ö    ã    ë    ò    •    ≤    ¿    Õ    ⁄    Á    Ù        %    +    1    7    >    L    Z    h    v    ï    ±    ø    ﬁ    Ï    ˙        ,    2    8    >    D    K    [    i    w    Ö    ì    °    Ø    Ω    À    Ÿ    Á    ı                 .    =    L    \    k    z    â    ò    ß    ∂    ≈    ‘    ‰    Û    #    3    B    Q    `    o    ~    ç    ú    ´    ∫    …    ÿ    Á    ˆ            #    2    A    P    `    o    ~    ç    ù    ¨                '    5    J    X    w    ª    »    ÷    ‚    Ó    ˚        "    0    =    J    W    q        å    ö    ¶    ≤    æ         ÷    ˜        ,    8    D    P    ]    j    v    Ç    è    õ    ¶    ≥    ¿    Õ    ⁄    Á    Ù                )    Z    g    t    Å    è    ú    ©    ∑    √    ‡    Ì    ˙        -    9    F    Q    d    q        ã    ó    £    ø    À    ◊    Ô             
+        /    ;    G    T    a    n    {    à    ¶    ≤    æ         ◊    Â    Ú    ˇ             :    o    |    â    ñ    £    ∞    Ω         ◊    ‰    ¯            I    U    `    l    x    Ñ    ê    ú    ®    ¥    …    ’    ‚    Ô    ¸    
+        #    0    =    J    W    d    r    ~    å    ö    ®    ∂    ƒ    “    ‡    Ó    ¸    
+    $    :    F    T    c    p    }    ä    ó    §    ∏    ≈    ⁄    Á    Ù        H    U    b    p    }    ã    ù    ™    ∑    ƒ    “    Î    ¯                ,    9    M    Z    h    v    É    ê    ù    √    ÷    Ô    ¸    	          7     D     Q     _     l     y     Ü     ì     †     ≠     ∫     «     ‘     ‚          
+!    +!    9!    l!    x!    Ö!    ê!    ù!    ™!    ∑!    ƒ!    —!    ﬁ!    %"    ®"    ¡"    Œ"    €"    Ë"    ı"    #    #    #    )#    6#    F#    V#    d#    G$    Y$    _$    e$    l$    y$    Ü$    ì$    †$    ≠$    ∫$    ¯$    %    %    (%    <%    I%    V%    c%    p%    }%    ñ%    £%    ≥%    √%    ”%    „%     &    
+&    &    p&    }&    ã&    ó&    §&    ≤&    æ&     &    ◊&    ‰&    Ò&    ˛&    '    '    ,'    9'    F'    S'    `'    ÷'    ‰'    Ò'    ˛'    (    X(    e(    r(    (    ˙(    )    )    $)    0)    <)    H)    U)    |)    ©)    ∂)    ›)    Í)    ˜)    ^*    k*    x*    ë*    ´*    “*     +    +    +    ,+    9+    F+    S+    `+    m+    z+    á+    î+    °+    Æ+    ª+    »+    ’+    ‚+    Ó+    ˚+    	,    ,    7,    D,    Q,    ^,    l,    y,    ì,    †,    ≠,    ¡,    Ê,    Ï,    Ú,    ¯,    ˛,    -    
+-    -    -    O-    i-    v-    ê-    ù-    ™-    ∑-    €-    -    ˝-    .    0.    >.    I.    V.    c.    p.    }.    ä.    ó.    0/    </    I/    \/    b/    h/    n/    u/    í/    ¢/    ±/    ø/    Õ/    €/    È/     0    0    #0    10    X0    o0    z0    ë0    ¢0    ≥0    ¿0    Õ0    ⁄0    Á0    Ù0    1    1     1    .1     H1    V1    p1    ~1    ò1    ¶1    ¿1    Œ1    ”1    ⁄1    Â1    1    2    $2    )2    -2    12    82    Y2    k2    u2    Å2    ç2    ö2    ß2    À2    ˆ2    3    
+3    3     3    .3    53    :3    H3    M3    e3    s3    x3    Ü3    Ì3    Ú3    ˛3    
+4    4    "4    :4    L4    X4    f4    k4    w4    É4    è4    õ4    ß4    º4     4    ÷4    „4    4    5    5    5    D5    P5    \5    o5    {5    à5    Ø5    ª5    «5    ”5    ﬂ5    Î5     6    6    6    &6    36    A6    M6    Z6    g6    t6    Å6    é6    õ6    ©6    µ6    √6    —6    ﬂ6    Ì6    ˚6    	7    7    %7    37    A7    P7    ^7    l7    z7    î7    ¢7    ≤7    ¿7    Œ7    ‹7    Í7    ¯7    8    8    "8    08    >8    L8    g8    u8    É8    ë8    ü8    ≠8    ª8    …8    ◊8    Â8    Û8    9    9    9    /9    >9    M9    \9    k9    z9    â9    ò9    ß9    ∂9    ≈9    ‘9    „9    Ú9    :    :    :    .:    =:    L:    [:    j:    y:    à:    ò:    §:    ±:    æ:    —:    Ë:    ˇ:    
+;    ;    #;    /;    ;;    G;    S;    _;    k;    á;    ì;    ™;    ∂;    ¬;    Œ;    ⁄;    Á;    Ò;    ˛;    
+<    <    &<    B<    U<    b<    o<    |<    â<    ñ<    £<    ∞<    Ω<     <    ◊<    ‰<    Ò<    =    
+=    =    =    =    "=    (=    /=    <=    J=    X=    f=    è=    ú=    ©=    ∂=    √=    –=    ›=    Í=    ¯=    >    >     >    +>    7>    D>    Q>    h>    t>    ë>    ù>    ©>    µ>    ¬>    –>    Â>    Ú>    ?    ?    ?    *?    6?    B?    N?    S?    v?    ô?    •?    ≤?    ø?    Õ?    ‚?     @    @    @    +@    1@    7@    =@    C@    I@    O@    f@    s@    Ö@    ã@    ë@    ó@    ù@    £@    ©@    Ø@    À@    ◊@    „@    @    ˝@    A    DA    VA    \A    bA    hA    nA    tA    zA    ÄA    ÜA    åA    íA    òA    ûA    §A    ´A    ΩA    √A    …A    œA    ’A    €A    ·A    ÁA    ÌA    ÛA    ˘A    ˇA    B    
+B    B    B    B    #B    )B    /B    5B    ;B    AB    GB    MB    SB    YB    _B    eB    kB    rB    ÑB    äB    êB    ñB    úB    ¢B    ©B    ∂B    √B    —B    ﬁB    ÎB    ¯B    C    #C    6C    <C    BC    HC    OC    ]C    kC    yC    áC    ¶C    ¬C    –C    ÔC    ˝C    
+D    *D    =D    CD    ID    OD    UD    \D    lD    zD    àD    ñD    §D    ≤D    ¿D    ŒD    ‹D    ÍD    ¯D    E    E    "E    1E    ?E    NE    ]E    mE    |E    ãE    öE    ©E    ∏E    «E    ÷E    ÂE    ıE    F    $F    4F    CF    RF    aF    pF    F    éF    ùF    ¨F    ªF     F    ŸF    ËF    ˜F    G    G    $G    3G    BG    QG    aG    pG    G    éG    ûG    ≠G    
+H    H    H    (H    6H    KH    YH    xH    ºH    …H    ◊H    „H    ÔH    ¸H    	I    #I    1I    >I    KI    XI    rI    ÄI    çI    õI    ßI    ≥I    øI    ÀI    ◊I    ¯I     J    -J    9J    EJ    QJ    ^J    kJ    wJ    ÉJ    êJ    úJ    ßJ    ¥J    ¡J    ŒJ    €J    ËJ    ıJ    K    K    K    *K    [K    hK    uK    ÇK    êK    ùK    ™K    ∏K    ƒK    ·K    ÓK    ˚K    L    .L    :L    GL    RL    eL    rL    ÄL    åL    òL    §L    ¿L    ÃL    ÿL    L    M    M    M    M    0M    <M    HM    UM    bM    oM    |M    âM    ßM    ≥M    øM    ÀM    ÿM    ÊM    ÛM     N    N    !N    ;N    pN    }N    äN    óN    §N    ±N    æN    ÀN    ÿN    ÂN    ˘N    O    O    JO    VO    aO    mO    ÉO    èO    ùO    ¨O    πO    ∆O    ”O    ‡O    ÌO    P    P    #P    0P    =P    JP    ëP    ûP    ´P    πP    ∆P    ‘P    ÊP    ÛP     Q    
+Q    Q    4Q    AQ    NQ    [Q    hQ    uQ    ÇQ    ñQ    £Q    ±Q    øQ    ÃQ    ŸQ    ÊQ    R    R    8R    ER    RR    fR    ÄR    çR    öR    ®R    µR    ¬R    œR    ‹R    ÈR    ˆR    S    S    S    +S    9S    SS    tS    ÇS    µS    ¡S    ŒS    ŸS    ÊS    ÛS     T    
+T    T    'T    nT    ÒT    
+U    U    $U    1U    >U    KU    XU    eU    rU    U    èU    üU    ≠U    êV    ¢V    ®V    ÆV    µV    ¬V    œV    ‹V    ÈV    ˆV    W    AW    WW    dW    qW    ÖW    íW    üW    ¨W    πW    ∆W    ﬂW    ÏW    ¸W    X    X    ,X    IX    VX    cX    πX    ∆X    ‘X    ‡X    ÌX    ˚X     Y    Y     Y    -Y    :Y    GY    [Y    hY    uY    ÇY    èY    úY    ©Y    Z    -Z    :Z    GZ    aZ    °Z    ÆZ    ªZ    »Z    C[    U[    a[    m[    y[    Ö[    ë[    û[    ≈[    Ú[    ˇ[    &\    3\    @\    ß\    ¥\    ¡\    ⁄\    Ù\    ]    P]    \]    h]    u]    Ç]    è]    ú]    ©]    ∂]    √]    –]    ›]    Í]    ˜]    ^    ^    ^    +^    7^    D^    R^    `^    Ä^    ç^    ö^    ß^    µ^    ¬^    ‹^    È^    ˆ^    
+_    /_    5_    ;_    A_    G_    M_    S_    Y_    `_    ò_    ≤_    ø_    Ÿ_    Ê_    Û_     `    $`    9`    F`    ``    y`    á`    í`    ü`    ¨`    π`    ∆`    ”`    ‡`    ya    Öa    ía    •a    ´a    ±a    ∑a    æa    €a    Îa    ˙a    b    b    $b    2b    Pb    ^b    lb    zb    °b    ∏b    √b    ⁄b    Îb    ¸b    	c    c    #c    :c    Gc    Uc    âc    óc    ±c    øc    Ÿc    Ác    ıc  F  d    d                   .                              n     .symtab .strtab .shstrtab .note.gnu.build-id .note.Linux .rel.init.text .rel.exit.text .rodata .rel__param .modinfo .rodata.str1.4 .rodata.str .ARM.extab.init.text .rel.ARM.exidx.init.text .ARM.extab.exit.text .rel.ARM.exidx.exit.text .data .rel__bug_table .rel.gnu.linkonce.this_module .init.plt .bss .note.GNU-stack .comment .ARM.attributes .rel.debug_frame .rel.debug_info .debug_abbrev .rel.debug_aranges .rel.debug_ranges .rel.debug_line .debug_str                                                        4   $                  .              X                     ü             p                      ö             p                    :   	   @       HÃ  ®   ,            »             t                    I   	   @       Ã     ,            X             ê                    d             ò                    `   	   @       Õ      ,   	         l             ¨  ∑                  u      2       d  g                 Ñ      2       À                   ê             Ë                    ©     pÇ       Ù                   •   	   @       (Õ     ,            æ             ¸                    ◊     pÇ                          ”   	   @       @Õ     ,            Ï                                 ˆ                                 Ú   	   @       XÕ     ,                        @  @          @         	   @       hÕ     ,            %        @  Ä                             A  Å                    *            Ç                     /             Ç                     ?     0       Ç  ¨                 /             .                     H    p        .  1                  \             `  `                  X  	   @       xÕ      ,             m             ¿  !d                 i  	   @       òÕ  ∏1  ,   "         y             ·j  û                  ã             r  @                  á  	   @       Pˇ      ,   %         û             ør                    ö  	   @       pˇ      ,   '         ∞             ◊r  Å                 ¨  	   @       êˇ     ,   )         º     0       X{  ŒJ                              (∆  ¿  -   E         	              Ë   `                               †ˇ  «                 
